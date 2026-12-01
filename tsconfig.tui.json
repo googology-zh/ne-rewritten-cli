@@ -1,0 +1,29 @@
+{
+    "compilerOptions": {
+        "target": "ES2023",
+        "useDefineForClassFields": true,
+        "module": "ESNext",
+        "lib": ["ES2023", "DOM", "DOM.Iterable"],
+        "skipLibCheck": true,
+        "moduleResolution": "bundler",
+        "allowImportingTsExtensions": true,
+        "isolatedModules": true,
+        "moduleDetection": "force",
+        "noEmit": true,
+        "strict": true,
+        "noFallthroughCasesInSwitch": true,
+        "types": ["node", "vite/client"],
+        "paths": {
+            "@/*": ["./src/*"]
+        }
+    },
+    "include": [
+        "src-tui/**/*.ts",
+        "src/core/**/*.ts",
+        "src/notations/**/*.ts",
+        "src/notation-definition.ts",
+        "src/utils.ts",
+        "src/composables/use_i18n.ts"
+    ],
+    "exclude": ["src/**/*.vue", "src/**/*.tsx"]
+}
