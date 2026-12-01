@@ -36,3 +36,6 @@ dist-ssr
 !README.md
 /*.html
 other-notation
+
+dist-tui
+/.vs
